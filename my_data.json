@@ -3,8 +3,8 @@
     {
       "name": "김철자",
       "age": 23,
-      "major": "컴퓨터공학",
-      "studentId": "22000101",
+      "major": "기계공학",
+      "studentId": "77777777",
       "id": "1"
     },
     {
@@ -57,32 +57,18 @@
       "studentId": "22100909"
     },
     {
-      "id": "10",
-      "name": "차은우",
-      "age": 24,
-      "major": "컴퓨터공학",
-      "studentId": "21901010"
+      "name": "김철중",
+      "age": 55,
+      "major": "철학과",
+      "studentId": "90150210",
+      "id": "10"
     },
     {
-      "id": "45b8",
-      "name": "",
-      "age": null,
-      "major": "",
-      "studentId": ""
-    },
-    {
-      "id": "d405",
-      "name": "",
-      "age": null,
-      "major": "",
-      "studentId": ""
-    },
-    {
-      "id": "aba8",
-      "name": "김신영",
-      "age": 22,
-      "major": "컴퓨터공학 ",
-      "studentId": "22200114"
+      "id": "8699",
+      "name": "김철중",
+      "age": 55,
+      "major": "철학과 ",
+      "studentId": "90150210"
     }
   ]
 }
