@@ -51,7 +51,6 @@
     </div>
 
     <script>
-        // JQuery: 문서가 준비되면 실행
         $(function() {
             const API_URL = "http://localhost:3000/students";
 
@@ -68,7 +67,6 @@
                         $("#div_list").html(""); // 목록 초기화
 
                         students.forEach(function(student) {
-                            // my_data.json의 모든 항목 표시
                             let itemHtml = `
                                 <div class="student-item" data-id="${student.id}">
                                     <strong>${student.id}. ${student.name}</strong> (${student.age}세, ${student.major}, ${student.studentId})
@@ -100,7 +98,6 @@
                 xhr.send(JSON.stringify(data));
                 
                 xhr.onload = () => {
-                    // json-server는 POST 성공 시 201(Created)을 반환합니다.
                     if (xhr.status === 201) { 
                         alert("신규 학생 등록 성공!");
                         $("#btn_list").click(); // 목록 새로고침
@@ -121,7 +118,7 @@
                 }
 
                 const xhr = new XMLHttpRequest();
-                xhr.open("PUT", `${API_URL}/${id}`); // URL에 ID 포함
+                xhr.open("PUT", `${API_URL}/${id}`); 
                 xhr.setRequestHeader("content-type", "application/json");
 
                 let data = { 
@@ -172,9 +169,7 @@
                     }
                 }
             });
-
-            // (보너스 기능) 목록에서 '수정용 불러오기' 버튼 클릭 시
-            // JQuery의 동적 이벤트 바인딩 (on) 사용
+            
             $("#div_list").on("click", ".btn-edit-load", function() {
                 // 클릭된 버튼이 속한 .student-item 찾기
                 const item = $(this).closest(".student-item");
